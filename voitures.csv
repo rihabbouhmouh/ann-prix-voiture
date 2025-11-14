@@ -1,0 +1,501 @@
+marque,modele,annee,kilometrage,carburant,puissance,prix
+Audi,Q5,2022,62949,Essence,241,40806
+Toyota,Yaris,2013,164267,Essence,99,13830
+Mercedes,Classe A,2021,36765,Diesel,134,40932
+Citroën,Berlingo,2016,164579,Electrique,76,13321
+Audi,A4,2013,118232,Electrique,209,38794
+Volkswagen,Passat,2024,22121,Diesel,104,32313
+Volkswagen,Polo,2017,83398,Hybride,73,20908
+Peugeot,308,2021,71441,Electrique,117,29672
+Audi,Q5,2018,121528,Electrique,230,55448
+Opel,Corsa,2021,38084,Diesel,114,18726
+Audi,A3,2017,126204,Essence,152,34967
+Opel,Crossland,2019,105718,Essence,103,14992
+Audi,Q3,2023,48437,Essence,154,42322
+Mercedes,GLA,2023,32239,Hybride,222,49461
+Opel,Astra,2021,58054,Essence,121,22363
+Volkswagen,Polo,2014,208587,Essence,105,14750
+Audi,Q3,2012,233988,Essence,147,22202
+Volkswagen,Polo,2023,22511,Diesel,96,27016
+Volkswagen,Golf,2018,95172,Essence,131,21257
+Citroën,C4,2021,48504,Essence,121,22466
+Renault,Megane,2013,229172,Essence,125,7914
+Renault,Megane,2011,204222,Diesel,70,5332
+Peugeot,208,2021,98222,Diesel,124,23656
+Renault,Captur,2015,206079,Essence,80,10616
+Renault,Clio,2021,73790,Diesel,128,20460
+Opel,Crossland,2024,16549,Essence,102,24689
+Audi,A4,2017,97981,Essence,161,33154
+Opel,Grandland,2018,111335,Diesel,101,15691
+Ford,Fiesta,2012,200297,Diesel,123,11054
+Toyota,C-HR,2020,95822,Electrique,94,26466
+Peugeot,308,2015,146021,Diesel,117,15863
+Toyota,RAV4,2012,162620,Diesel,91,12295
+BMW,Série 3,2022,52453,Diesel,140,39910
+Renault,Clio,2021,51974,Diesel,99,24988
+Mercedes,Classe C,2012,193439,Diesel,165,32682
+Citroën,Berlingo,2010,176302,Essence,102,6884
+Peugeot,208,2019,118970,Electrique,93,22426
+BMW,X1,2011,155098,Essence,223,34097
+BMW,X3,2016,154043,Essence,132,27719
+Audi,A3,2013,237793,Hybride,234,31959
+Peugeot,308,2016,105787,Diesel,131,16948
+Opel,Astra,2015,94514,Essence,77,14187
+Mercedes,GLA,2013,153605,Hybride,218,42651
+Volkswagen,Passat,2022,13322,Electrique,127,34390
+Mercedes,Classe C,2014,217008,Essence,248,31343
+Renault,Captur,2011,223500,Essence,130,8704
+Mercedes,Classe C,2022,25624,Diesel,205,39418
+Mercedes,GLA,2010,211251,Essence,220,29510
+Opel,Astra,2014,172619,Hybride,138,13917
+Toyota,C-HR,2016,153552,Electrique,93,24332
+Citroën,Berlingo,2010,256617,Diesel,136,5174
+Toyota,Corolla,2020,69779,Essence,77,23523
+Opel,Astra,2023,22711,Hybride,144,33880
+Volkswagen,Golf,2014,105742,Electrique,93,24933
+Renault,Captur,2013,167528,Essence,131,12806
+Renault,Captur,2022,25938,Diesel,131,25484
+Ford,Focus,2022,46616,Hybride,121,30933
+Mercedes,Classe A,2012,141507,Diesel,172,34221
+Ford,Kuga,2022,65368,Electrique,145,36505
+Opel,Grandland,2010,230954,Essence,111,3878
+Opel,Astra,2014,165084,Diesel,134,12325
+Renault,Captur,2016,130666,Electrique,100,19737
+BMW,X1,2020,45377,Essence,245,39860
+Toyota,Yaris,2024,31885,Diesel,131,29633
+Renault,Clio,2017,149748,Diesel,114,17139
+Mercedes,GLC,2015,147809,Electrique,139,38070
+Ford,Fiesta,2023,31603,Essence,144,27112
+Toyota,Corolla,2021,43241,Essence,105,27584
+Opel,Grandland,2011,146612,Essence,96,8761
+Renault,Clio,2010,163640,Diesel,82,8449
+BMW,Série 3,2012,161825,Diesel,175,31994
+Mercedes,GLA,2017,116118,Essence,182,37645
+Renault,Clio,2010,147257,Diesel,124,11421
+Renault,Clio,2024,23574,Diesel,122,30279
+Opel,Crossland,2010,187665,Essence,114,6517
+Renault,Clio,2017,97091,Diesel,95,16611
+BMW,Série 3,2012,213161,Diesel,176,27066
+Audi,Q3,2014,140018,Diesel,157,30453
+Peugeot,308,2024,21367,Diesel,107,26659
+Audi,A4,2012,201604,Diesel,193,28920
+Volkswagen,Passat,2014,95883,Electrique,112,22781
+Citroën,C5,2018,82952,Diesel,85,17329
+Toyota,C-HR,2017,131785,Diesel,101,17184
+Opel,Crossland,2012,132052,Hybride,91,9624
+Renault,Clio,2018,67808,Essence,95,21534
+Ford,Focus,2024,3267,Diesel,95,30368
+Toyota,Yaris,2012,161375,Essence,83,14166
+Audi,A4,2017,121760,Diesel,226,36267
+Peugeot,308,2015,116639,Diesel,97,13026
+Ford,Fiesta,2016,94933,Essence,82,17634
+Volkswagen,Polo,2012,289119,Diesel,103,7049
+Toyota,Yaris,2021,35664,Essence,95,28662
+Toyota,RAV4,2022,26857,Essence,73,30844
+Toyota,RAV4,2018,59288,Essence,105,28368
+BMW,Série 3,2013,191279,Electrique,232,42049
+BMW,X1,2023,58456,Electrique,163,51697
+Opel,Astra,2013,121889,Diesel,116,12215
+BMW,Série 1,2023,30592,Essence,129,43952
+Opel,Grandland,2011,192319,Essence,142,8930
+Toyota,Corolla,2016,134937,Hybride,144,27655
+Citroën,C5,2010,280094,Diesel,141,4221
+Mercedes,Classe C,2021,60523,Essence,242,49794
+Volkswagen,Golf,2022,59563,Diesel,83,27418
+BMW,Série 1,2016,94724,Diesel,172,39077
+Citroën,C5,2012,233565,Diesel,111,5482
+Renault,Kadjar,2023,31113,Hybride,96,31649
+Volkswagen,Polo,2011,203695,Hybride,107,12748
+Volkswagen,Golf,2017,198009,Diesel,98,13615
+Peugeot,3008,2024,25288,Diesel,96,25129
+Opel,Grandland,2015,93565,Essence,81,15023
+Toyota,Corolla,2011,221852,Diesel,137,12967
+Mercedes,GLC,2024,34100,Essence,170,51399
+Toyota,Yaris,2015,135418,Electrique,105,21317
+Ford,Fiesta,2024,3026,Essence,116,25861
+Ford,Focus,2013,149512,Hybride,94,16101
+BMW,Série 3,2016,142624,Essence,227,41602
+BMW,X3,2018,120321,Diesel,148,34816
+BMW,Série 3,2021,65486,Essence,224,40011
+BMW,Série 3,2021,43954,Diesel,242,48357
+Renault,Clio,2022,39648,Diesel,147,27264
+Peugeot,308,2015,166648,Diesel,132,12776
+Toyota,Yaris,2016,89219,Electrique,103,27170
+Audi,Q3,2021,67161,Hybride,176,43472
+Toyota,RAV4,2020,59475,Diesel,136,29507
+Toyota,Corolla,2012,227170,Essence,85,10167
+Mercedes,Classe C,2014,142515,Diesel,193,29717
+Audi,A3,2012,216582,Essence,201,31098
+Mercedes,GLC,2020,77205,Essence,139,42620
+BMW,X3,2023,32522,Essence,205,50970
+Renault,Megane,2023,32188,Diesel,83,25411
+Peugeot,208,2018,106748,Essence,73,15758
+Peugeot,3008,2014,116742,Essence,86,14246
+BMW,Série 3,2021,95151,Essence,172,36684
+Renault,Megane,2014,144641,Essence,123,15126
+Citroën,C3,2013,208432,Hybride,128,10128
+Citroën,C4,2011,135060,Essence,89,8534
+Volkswagen,Tiguan,2010,158841,Diesel,95,11130
+Ford,Fiesta,2017,166928,Diesel,111,14831
+Citroën,C5,2011,173608,Hybride,81,7901
+Renault,Clio,2010,163366,Electrique,131,15351
+Citroën,Berlingo,2024,29480,Hybride,139,36416
+Peugeot,208,2021,71160,Essence,83,19842
+Audi,A3,2012,238229,Electrique,222,31107
+Toyota,RAV4,2021,57878,Essence,109,26872
+Audi,Q5,2016,176033,Essence,135,29095
+Peugeot,3008,2012,223292,Hybride,108,8665
+Renault,Clio,2023,38657,Diesel,79,20354
+Audi,Q5,2014,163360,Diesel,239,30222
+Volkswagen,Polo,2023,30263,Diesel,148,29078
+Renault,Clio,2017,118188,Essence,108,19034
+Toyota,RAV4,2023,53213,Diesel,143,25356
+Ford,Focus,2018,103505,Essence,74,18622
+Audi,A3,2018,129123,Electrique,181,53759
+Citroën,Berlingo,2012,187756,Essence,142,11533
+Mercedes,Classe C,2020,61931,Hybride,195,44194
+Toyota,Yaris,2014,124600,Diesel,107,16149
+Mercedes,GLC,2019,106693,Diesel,186,37321
+Peugeot,5008,2020,94673,Hybride,149,28570
+Renault,Captur,2020,50041,Essence,122,24873
+BMW,X3,2016,139436,Hybride,150,42073
+Opel,Grandland,2020,101940,Essence,81,14442
+Renault,Clio,2010,216943,Essence,99,5221
+Ford,Puma,2011,237397,Essence,91,7330
+Volkswagen,Polo,2013,168679,Essence,79,12813
+BMW,Série 3,2017,123552,Essence,126,29327
+Renault,Megane,2024,27997,Diesel,95,22641
+Peugeot,208,2013,133947,Diesel,98,13673
+Volkswagen,Passat,2011,186112,Hybride,136,17356
+Toyota,C-HR,2022,50918,Electrique,75,37564
+Mercedes,GLA,2020,74902,Diesel,183,45788
+Toyota,C-HR,2011,230941,Hybride,115,11528
+Mercedes,GLC,2024,14122,Diesel,212,43169
+Mercedes,GLC,2021,44647,Electrique,136,58192
+Volkswagen,Passat,2018,89299,Essence,71,22313
+Renault,Kadjar,2014,125835,Essence,107,13367
+Ford,Fiesta,2021,53999,Hybride,110,26100
+Ford,Focus,2024,28283,Diesel,143,30792
+Peugeot,5008,2010,207057,Diesel,102,8076
+Opel,Astra,2016,189945,Essence,84,8647
+Audi,Q5,2010,315407,Electrique,160,26566
+Toyota,C-HR,2011,244838,Diesel,76,8323
+Volkswagen,Polo,2019,79324,Hybride,129,30358
+Peugeot,308,2021,42328,Essence,122,27011
+Citroën,Berlingo,2011,166913,Essence,125,11086
+Citroën,Berlingo,2019,68458,Diesel,148,19536
+Renault,Megane,2014,164794,Diesel,73,10791
+Volkswagen,Passat,2017,186367,Diesel,135,17632
+Volkswagen,Polo,2016,158406,Essence,81,15374
+Peugeot,5008,2014,171397,Diesel,111,11535
+Peugeot,3008,2014,110029,Hybride,129,19158
+Toyota,RAV4,2018,103496,Diesel,97,19449
+Mercedes,Classe A,2024,25604,Diesel,166,42162
+Opel,Crossland,2015,89687,Essence,70,12818
+Toyota,RAV4,2021,52323,Diesel,106,24987
+Mercedes,Classe A,2010,272653,Diesel,227,26646
+Volkswagen,Polo,2023,34885,Essence,98,29755
+Citroën,C4,2014,147612,Electrique,147,19460
+Volkswagen,Golf,2011,251950,Electrique,125,12345
+Peugeot,3008,2021,56262,Diesel,70,22841
+BMW,Série 1,2024,22567,Essence,233,45905
+Opel,Grandland,2024,30186,Diesel,88,25913
+Mercedes,GLC,2014,127929,Diesel,182,38991
+Ford,Fiesta,2022,64058,Hybride,137,31547
+BMW,Série 3,2013,208518,Diesel,142,25223
+Renault,Kadjar,2023,5894,Diesel,90,24368
+Ford,Fiesta,2010,211016,Diesel,80,6316
+Opel,Astra,2023,34318,Diesel,135,24011
+Mercedes,Classe A,2019,79799,Essence,163,41070
+Audi,A4,2023,37365,Diesel,144,42479
+Citroën,C5,2013,150050,Electrique,137,15362
+Volkswagen,Polo,2020,121625,Electrique,105,30701
+Peugeot,208,2022,42199,Diesel,143,28619
+Audi,Q3,2017,98753,Hybride,173,42388
+Toyota,Yaris,2019,139959,Essence,95,19142
+Opel,Grandland,2019,95831,Essence,118,16863
+Mercedes,GLC,2011,237215,Diesel,208,24490
+Volkswagen,Polo,2010,199017,Diesel,102,8822
+Renault,Megane,2014,218913,Diesel,79,7225
+Ford,Focus,2018,105982,Electrique,136,26704
+Audi,A3,2010,266718,Essence,187,24562
+Opel,Grandland,2016,143757,Hybride,105,13424
+Toyota,Yaris,2020,80462,Essence,129,22998
+Mercedes,GLC,2020,68903,Diesel,186,42074
+Opel,Crossland,2015,204367,Diesel,99,7880
+BMW,X3,2019,90490,Electrique,174,51738
+Ford,Kuga,2021,79187,Essence,85,21312
+Audi,Q5,2012,243727,Essence,203,27548
+Peugeot,5008,2016,163853,Hybride,83,14006
+Audi,A4,2022,33554,Essence,174,39195
+BMW,X1,2024,18485,Electrique,168,53694
+Peugeot,208,2012,266796,Diesel,136,8323
+Volkswagen,Polo,2018,121159,Essence,135,19656
+BMW,Série 1,2013,170732,Diesel,144,28987
+Peugeot,5008,2014,182295,Essence,82,12649
+Volkswagen,Polo,2022,40112,Essence,71,27322
+Citroën,C5,2012,167042,Diesel,80,8433
+Toyota,RAV4,2018,98652,Diesel,76,21368
+Renault,Kadjar,2013,207636,Electrique,121,11807
+Volkswagen,Passat,2015,106745,Diesel,76,16716
+BMW,Série 3,2016,93523,Diesel,198,37012
+Audi,A4,2017,95832,Diesel,171,32115
+Mercedes,Classe C,2023,28380,Essence,161,51052
+Renault,Clio,2010,212301,Diesel,127,6803
+Toyota,Yaris,2021,71898,Diesel,141,24643
+Renault,Kadjar,2016,140642,Diesel,134,15378
+Toyota,Yaris,2017,113079,Essence,93,18157
+Renault,Clio,2013,121787,Diesel,80,13346
+Citroën,C5,2012,248431,Essence,133,6673
+Renault,Captur,2017,100889,Hybride,119,18155
+Volkswagen,Polo,2013,218061,Hybride,131,16785
+Opel,Corsa,2013,184738,Essence,122,10431
+Peugeot,3008,2019,51529,Essence,91,20668
+Volkswagen,Golf,2021,71846,Essence,101,23870
+Audi,A3,2021,61914,Electrique,245,64436
+Toyota,Corolla,2016,127386,Essence,91,21740
+BMW,X3,2022,41079,Diesel,146,46383
+Citroën,C5,2017,150518,Essence,125,15838
+BMW,X1,2016,152875,Diesel,247,34923
+Toyota,Corolla,2019,95645,Essence,134,23444
+Citroën,Berlingo,2019,101217,Diesel,115,18569
+Peugeot,208,2022,56602,Diesel,127,21354
+Renault,Megane,2023,45864,Diesel,85,20701
+Audi,A4,2017,103681,Diesel,139,35393
+BMW,X1,2019,112750,Essence,157,33673
+Ford,Fiesta,2013,191798,Diesel,72,7772
+Opel,Crossland,2013,248277,Diesel,88,3879
+Citroën,C3,2024,9957,Essence,99,30505
+Mercedes,GLA,2013,136962,Diesel,232,34595
+Peugeot,3008,2013,209218,Essence,126,12699
+Renault,Clio,2015,142128,Diesel,139,17269
+Audi,A3,2019,70004,Diesel,169,33457
+Renault,Megane,2023,34545,Diesel,120,28689
+Opel,Crossland,2023,3615,Essence,118,25611
+Mercedes,GLC,2015,154456,Diesel,219,38182
+BMW,Série 3,2021,66997,Essence,155,35185
+Toyota,C-HR,2019,65927,Essence,83,22246
+BMW,X1,2019,72235,Hybride,226,42850
+Opel,Crossland,2018,120212,Essence,139,19419
+Peugeot,5008,2017,144065,Diesel,83,15792
+Opel,Corsa,2011,180922,Essence,118,7571
+Ford,Fiesta,2021,43082,Essence,140,28114
+Renault,Clio,2017,137222,Essence,110,17659
+Renault,Clio,2011,135756,Essence,74,11010
+Ford,Focus,2019,111513,Diesel,145,18051
+Toyota,Corolla,2021,34037,Essence,90,24822
+Volkswagen,Polo,2013,189107,Diesel,83,10589
+Ford,Puma,2019,143104,Hybride,72,21491
+Renault,Megane,2013,129779,Hybride,119,13995
+Mercedes,GLA,2020,49544,Essence,160,44535
+Mercedes,GLC,2016,71124,Diesel,131,32306
+Citroën,C3,2012,183233,Hybride,70,6862
+Toyota,Yaris,2021,65762,Hybride,88,33217
+Audi,Q5,2010,181475,Diesel,221,31489
+Audi,Q5,2020,73055,Diesel,128,39292
+Peugeot,308,2012,154042,Hybride,72,13448
+Opel,Grandland,2014,168448,Essence,104,8905
+Ford,Kuga,2024,31722,Essence,91,29103
+Citroën,C3,2013,161812,Diesel,97,10177
+BMW,Série 1,2013,169444,Essence,186,33046
+Ford,Kuga,2015,188582,Essence,145,13632
+Ford,Kuga,2021,62505,Diesel,92,19915
+Peugeot,5008,2023,41850,Diesel,104,24523
+Volkswagen,Golf,2018,106188,Diesel,120,23038
+Citroën,C3,2021,65396,Essence,88,23270
+Toyota,Corolla,2014,154132,Diesel,133,17583
+Volkswagen,Golf,2023,12999,Diesel,110,24841
+Volkswagen,Passat,2017,78513,Hybride,124,26552
+Renault,Kadjar,2023,28268,Diesel,90,21042
+Volkswagen,Golf,2012,219173,Diesel,78,9524
+Renault,Megane,2017,92010,Electrique,88,25282
+BMW,X3,2014,226540,Diesel,174,27245
+Volkswagen,Polo,2021,66524,Diesel,103,24144
+Ford,Fiesta,2017,115623,Diesel,86,14017
+BMW,Série 3,2020,51018,Essence,154,40500
+Volkswagen,Passat,2010,203564,Diesel,118,9325
+Opel,Crossland,2015,124682,Electrique,110,18891
+Mercedes,GLA,2020,85483,Diesel,130,32996
+Renault,Kadjar,2021,71815,Diesel,81,21254
+Renault,Clio,2019,82772,Electrique,116,23536
+Volkswagen,Polo,2011,152952,Essence,88,12915
+Toyota,C-HR,2010,208381,Essence,108,10693
+Ford,Focus,2011,237802,Hybride,120,10224
+Ford,Kuga,2021,83595,Essence,107,25237
+Toyota,Corolla,2010,130221,Diesel,124,15249
+Opel,Corsa,2014,144386,Hybride,93,12783
+Mercedes,Classe C,2020,66286,Diesel,241,45601
+Peugeot,5008,2012,257916,Diesel,92,5663
+Opel,Crossland,2018,93196,Essence,103,15202
+Mercedes,GLA,2013,167036,Essence,245,37343
+Renault,Megane,2014,185552,Diesel,134,10571
+Renault,Clio,2011,205473,Diesel,144,8230
+Opel,Crossland,2023,19793,Essence,119,23939
+Mercedes,Classe C,2019,99206,Electrique,137,55797
+Renault,Clio,2022,48807,Diesel,82,22373
+BMW,Série 1,2020,86259,Hybride,228,45010
+Renault,Clio,2023,28722,Diesel,137,25212
+Toyota,Yaris,2012,180293,Essence,86,13792
+Peugeot,5008,2015,118080,Diesel,77,12236
+Renault,Clio,2013,179091,Electrique,80,11739
+BMW,Série 1,2015,154641,Hybride,139,35542
+Opel,Grandland,2015,161020,Essence,121,13307
+Audi,A4,2013,195779,Essence,201,29157
+Volkswagen,Tiguan,2022,27846,Diesel,132,31574
+Mercedes,Classe A,2024,18457,Diesel,186,49818
+Opel,Grandland,2023,36971,Diesel,104,20605
+Ford,Focus,2024,11064,Electrique,106,40345
+Mercedes,Classe A,2017,136061,Electrique,120,49930
+Peugeot,3008,2017,106714,Essence,73,16442
+BMW,X1,2012,256577,Diesel,153,19762
+Citroën,C5,2015,141865,Essence,85,12077
+Peugeot,308,2019,64401,Diesel,108,20631
+Audi,A4,2017,119652,Diesel,172,36891
+Renault,Clio,2023,32113,Electrique,126,37965
+Renault,Captur,2016,168256,Hybride,123,14570
+Peugeot,308,2011,235061,Diesel,91,6386
+Volkswagen,Golf,2020,56925,Hybride,147,35253
+Toyota,Corolla,2024,23743,Essence,95,32747
+BMW,Série 3,2010,253458,Essence,240,26181
+Citroën,C3,2020,89391,Hybride,120,23141
+Renault,Megane,2017,120541,Electrique,98,20693
+Ford,Puma,2016,140936,Essence,82,13439
+Toyota,C-HR,2020,69754,Electrique,90,32276
+Citroën,Berlingo,2014,177211,Essence,97,11307
+Citroën,C5,2011,201245,Diesel,82,5405
+Peugeot,5008,2018,126063,Diesel,114,15370
+Ford,Puma,2017,110382,Diesel,113,17234
+Toyota,Corolla,2015,185234,Diesel,123,16120
+Mercedes,Classe C,2023,31882,Essence,230,47743
+BMW,X3,2017,148375,Diesel,238,39150
+Renault,Kadjar,2021,73992,Electrique,103,26163
+Audi,Q5,2014,144374,Essence,176,30558
+Mercedes,GLC,2022,48999,Electrique,164,57151
+Volkswagen,Passat,2012,207212,Diesel,146,13817
+Audi,Q5,2019,132605,Diesel,194,40321
+BMW,Série 1,2010,204939,Essence,145,27607
+Citroën,C5,2022,49097,Hybride,97,27577
+Renault,Clio,2024,1000,Electrique,116,32674
+Peugeot,308,2010,154148,Electrique,123,14498
+BMW,X1,2011,295059,Essence,157,24712
+Peugeot,308,2019,115633,Essence,75,17871
+Renault,Clio,2020,74446,Hybride,139,23577
+Volkswagen,Tiguan,2021,45444,Electrique,87,34585
+Audi,A4,2015,138496,Essence,136,35137
+Mercedes,GLC,2011,250921,Electrique,215,35555
+Renault,Captur,2016,153809,Hybride,106,14130
+Mercedes,GLC,2021,51040,Essence,223,52346
+Toyota,C-HR,2020,52072,Essence,82,21675
+Volkswagen,Golf,2015,93643,Essence,104,16928
+Audi,Q3,2019,85582,Essence,210,39397
+Renault,Megane,2010,156643,Essence,74,6772
+Renault,Megane,2011,180073,Diesel,80,7547
+Mercedes,GLA,2021,35911,Hybride,166,58410
+Opel,Grandland,2014,175902,Diesel,84,8283
+Toyota,Yaris,2012,195429,Diesel,137,13088
+Citroën,C3,2010,248696,Diesel,130,5139
+Toyota,C-HR,2019,49829,Hybride,122,28817
+Audi,A3,2014,244428,Essence,173,25527
+Ford,Focus,2017,83047,Essence,72,20119
+BMW,X1,2013,192969,Electrique,206,41694
+Mercedes,Classe A,2020,61380,Essence,166,47208
+Audi,Q5,2017,93300,Hybride,135,34843
+Opel,Astra,2020,50105,Essence,79,19338
+Renault,Kadjar,2013,175599,Diesel,134,12436
+Citroën,Berlingo,2010,257929,Electrique,108,4502
+Renault,Captur,2016,133142,Essence,103,16701
+Ford,Fiesta,2015,191121,Essence,116,12986
+Renault,Clio,2012,101473,Diesel,137,14100
+Citroën,C5,2013,209979,Essence,103,7900
+Volkswagen,Passat,2020,98020,Diesel,109,19362
+Renault,Clio,2020,78278,Diesel,89,20546
+Audi,A4,2017,101259,Hybride,238,46328
+Audi,Q3,2012,182032,Essence,232,26618
+Mercedes,GLA,2014,125889,Essence,176,39754
+Mercedes,Classe C,2017,90067,Hybride,138,46023
+Peugeot,308,2024,16723,Essence,88,30139
+Toyota,C-HR,2022,42081,Essence,143,27698
+BMW,Série 3,2014,123248,Electrique,190,41723
+Opel,Astra,2018,142933,Diesel,107,15823
+Audi,Q3,2020,75606,Essence,227,42033
+Citroën,C5,2011,232596,Essence,117,6171
+Volkswagen,Tiguan,2021,76088,Essence,128,28268
+Mercedes,GLA,2017,156831,Diesel,147,34628
+Volkswagen,Tiguan,2010,273696,Diesel,101,6359
+BMW,Série 1,2019,73031,Essence,204,46940
+Volkswagen,Golf,2020,74369,Diesel,86,22717
+Ford,Focus,2011,230765,Diesel,116,6577
+Renault,Clio,2023,37222,Essence,127,27672
+Peugeot,308,2016,153211,Hybride,128,17783
+Toyota,Corolla,2012,237769,Diesel,77,7907
+Opel,Corsa,2018,103218,Essence,129,16990
+BMW,Série 1,2018,109797,Essence,177,34909
+BMW,Série 3,2017,134762,Diesel,211,34681
+BMW,X3,2020,67810,Diesel,180,39167
+Toyota,C-HR,2021,68518,Essence,70,28038
+Mercedes,GLC,2022,39495,Essence,228,53827
+Citroën,C5,2013,132680,Essence,125,13224
+Ford,Fiesta,2022,54809,Essence,124,23839
+Audi,Q5,2014,145641,Essence,158,28338
+Renault,Clio,2022,76429,Essence,91,22473
+Mercedes,Classe C,2016,152411,Hybride,176,35334
+Ford,Fiesta,2024,7479,Diesel,92,26434
+Audi,Q5,2014,186145,Diesel,152,25811
+Opel,Crossland,2023,55052,Essence,103,22928
+Audi,Q3,2024,5804,Essence,191,54382
+Ford,Kuga,2010,313089,Diesel,116,3215
+Peugeot,308,2012,181571,Diesel,146,12898
+Mercedes,GLC,2022,40840,Essence,190,41612
+Opel,Corsa,2012,92889,Essence,131,14691
+Ford,Kuga,2022,46277,Diesel,95,22023
+Ford,Focus,2021,73556,Diesel,149,22132
+Citroën,C4,2018,133405,Diesel,110,17187
+Citroën,C5,2014,128666,Diesel,77,12285
+Ford,Puma,2013,193325,Hybride,135,14413
+BMW,X1,2013,118641,Electrique,202,39141
+Toyota,RAV4,2016,179737,Essence,99,15343
+Renault,Clio,2021,55456,Diesel,142,24470
+Mercedes,GLC,2022,62869,Essence,218,49788
+Audi,Q5,2018,78397,Essence,140,38166
+Volkswagen,Polo,2014,149435,Diesel,130,17429
+BMW,X3,2017,117064,Diesel,249,37326
+Opel,Grandland,2020,73540,Essence,81,18063
+Audi,A4,2023,24574,Hybride,180,49212
+Mercedes,Classe C,2023,27023,Essence,142,52840
+Toyota,C-HR,2019,52219,Diesel,70,22637
+BMW,Série 3,2022,32498,Hybride,239,61035
+BMW,Série 1,2017,162477,Essence,223,38458
+Peugeot,308,2017,104278,Essence,117,21121
+Opel,Crossland,2022,35560,Diesel,82,18514
+Volkswagen,Tiguan,2020,71768,Hybride,117,27414
+BMW,Série 3,2024,25302,Hybride,218,63546
+Mercedes,Classe A,2022,46543,Diesel,246,50386
+Peugeot,308,2022,35505,Essence,93,24550
+Peugeot,3008,2021,76358,Diesel,94,21573
+Peugeot,3008,2016,122510,Hybride,128,22014
+Ford,Focus,2019,109497,Diesel,134,18395
+BMW,Série 3,2011,199347,Diesel,231,24750
+Toyota,Corolla,2013,175330,Electrique,82,15998
+Mercedes,Classe A,2015,152140,Diesel,227,34295
+BMW,X3,2017,122879,Essence,203,41904
+Audi,Q5,2022,50802,Electrique,207,64393
+Ford,Kuga,2012,213076,Essence,126,10138
+Mercedes,Classe C,2023,35142,Essence,213,46424
+Peugeot,308,2016,114740,Essence,79,13970
+Mercedes,GLC,2012,204009,Electrique,212,38261
+Opel,Crossland,2021,56340,Essence,95,22655
+Peugeot,5008,2015,90955,Hybride,115,22840
+Mercedes,GLC,2015,106343,Hybride,231,41746
+Audi,A3,2010,260697,Diesel,225,22387
+Peugeot,208,2015,213118,Diesel,109,11756
+Opel,Crossland,2024,22614,Diesel,146,27885
+BMW,X1,2021,67266,Essence,158,40766
+Ford,Puma,2023,41117,Electrique,129,36019
+BMW,X3,2021,66045,Diesel,239,39098
+Citroën,Berlingo,2012,181950,Essence,107,10100
+Toyota,Corolla,2018,105988,Hybride,128,29823
+Mercedes,Classe C,2013,148665,Diesel,203,30855
+BMW,X3,2022,41077,Diesel,200,38752
+Renault,Clio,2024,4165,Essence,92,25865
+Toyota,RAV4,2019,113346,Hybride,71,26139
+Renault,Megane,2016,165739,Electrique,82,17254
